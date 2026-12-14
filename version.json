@@ -1,8 +1,8 @@
 {
-  "version": "2.2.4",
-  "versionCode": 39,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.4/app-2.2.4-vc39.apk",
-  "sha256": "1AB937F83566699A927EAF3722C7A30F2CA83C9BF81DCF5EF2A9265ACCA630A7",
-  "size": 1211793,
-  "notes": "改变状态扩展到整组设备信息：androidId、oaid、品牌/机型/系统版本一并重生成，随请求发出"
+  "version": "2.2.5",
+  "versionCode": 40,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.5/app-2.2.5-vc40.apk",
+  "sha256": "CE60D8CE577607E24F5788C4BD1C47EB8E736972EC7BE3B54953FBD92A45E485",
+  "size": 1214117,
+  "notes": "新增网页阅读模式：我的页可打开官网 WebView，登录、收藏与阅读在网页内完成，Cookie 持久化。"
 }
