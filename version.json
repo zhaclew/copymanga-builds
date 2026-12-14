@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "versionCode": 31,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.1.0/CopyMangaX-2.1.0-vc31.apk",
-  "sha256": "315552F298A5BA3A2368E5AB0AFCC590632FEF8E7D929216FF2D6CDE4B3ED385",
-  "size": 1220304,
-  "notes": "拷贝漫画X 2.1.0\n\n- 书架支持按收藏时间 / 更新时间排序\n- 详情页新增漫画标签，点标签或作者名直接跳转搜索\n- 底部栏图标统一尺寸，顶栏刷新与搜索图标居中\n- 我的 > 设置新增「检查更新」和「获取更新」"
+  "version": "2.1.1",
+  "versionCode": 32,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.1.1/CopyMangaX-2.1.1-vc32.apk",
+  "sha256": "10D7DE57253832E83679B8EC1078870AB250C4855898F2204C1096ACF8357366",
+  "size": 1209022,
+  "notes": "排序栏加红色升降序箭头；分类标签移到封面右侧信息栏；检查更新 / 获取更新移到我的页，与我的书架同级；漫画→标签/作者→漫画逐级返回"
 }
