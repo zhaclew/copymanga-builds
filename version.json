@@ -1,8 +1,8 @@
 {
-  "version": "2.1.2",
-  "versionCode": 33,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.1.2/CopyMangaX-2.1.2-vc33.apk",
-  "sha256": "E46517F0F8C197BB8B47CBA484C1567168BE3EA37C049854EF15B349524E32A4",
-  "size": 1209228,
-  "notes": "我的页去掉设置入口，版本号居中显示；升降序箭头移进两个排序标签，红色标当前方向，收藏时间与更新时间各自记忆方向；首页最近更新与热门更新按漫画去重"
+  "version": "2.1.3",
+  "versionCode": 34,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.1.3/CopyMangaX-2.1.3-vc34.apk",
+  "sha256": "ABAC360CE4CD96397F58A9E6CCB678F10EFC110CC7DBDB356697045EFC441AFB",
+  "size": 1209156,
+  "notes": "排序标签整块可点，点当前标签切换升/降序；未选中标签箭头保持灰色，只有选中标签的当前方向标红"
 }
