@@ -1,8 +1,8 @@
 {
-  "version": "2.2.3",
-  "versionCode": 38,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.3/app-2.2.3-vc38.apk",
-  "sha256": "830A72B1871702754FC17FD9B24F5C6BFE331431A73D2D865D0D71250E310650",
-  "size": 1210683,
-  "notes": "我的页新增改变状态：重生成安装实例 UUID 与 pseudoid，清 token 与账号缓存，冷却 1 小时"
+  "version": "2.2.4",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.4/app-2.2.4-vc39.apk",
+  "sha256": "1AB937F83566699A927EAF3722C7A30F2CA83C9BF81DCF5EF2A9265ACCA630A7",
+  "size": 1211793,
+  "notes": "改变状态扩展到整组设备信息：androidId、oaid、品牌/机型/系统版本一并重生成，随请求发出"
 }
