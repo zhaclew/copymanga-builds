@@ -1,8 +1,8 @@
 {
-  "version": "2.3.1",
-  "versionCode": 44,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.3.1/app-2.3.1-vc44.apk",
-  "sha256": "AA7EEFB8CD856FB9084515ECAF002B12533D90931FD95AF6C81D4D5A9BD7FDB6",
-  "size": 1213972,
-  "notes": "我的页菜单统一：线性图标、行高与右侧值样式一致"
+  "version": "2.3.2",
+  "versionCode": 45,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.3.2/app-2.3.2-vc45.apk",
+  "sha256": "FC289CF9A3273F55F98522688F5A1D36DC7F5529C92484916F0BE7FE121EA240",
+  "size": 1214196,
+  "notes": "首页展开更多进发现页后返回回到首页；发现页标题可点回默认列表"
 }
