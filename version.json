@@ -1,8 +1,8 @@
 {
-  "version": "2.1.3",
-  "versionCode": 34,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.1.3/CopyMangaX-2.1.3-vc34.apk",
-  "sha256": "ABAC360CE4CD96397F58A9E6CCB678F10EFC110CC7DBDB356697045EFC441AFB",
-  "size": 1209156,
-  "notes": "排序标签整块可点，点当前标签切换升/降序；未选中标签箭头保持灰色，只有选中标签的当前方向标红"
+  "version": "2.2.0",
+  "versionCode": 35,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.0/CopyMangaX-2.2.0-vc35.apk",
+  "sha256": "78DED72DCD0215CB03721FB43F2138D97A97975B278B907CE3456676EDC2FC61",
+  "size": 1209205,
+  "notes": "首页新增漫画推荐，取 homeIndex 的 recComics，排在最近更新之前"
 }
