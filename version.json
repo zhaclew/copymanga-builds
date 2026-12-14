@@ -1,8 +1,8 @@
 {
-  "version": "2.2.6",
-  "versionCode": 41,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.6/app-2.2.6-vc41.apk",
-  "sha256": "9B9F5A7A89059C2DBCA3BA98C54237F4B16348BBE7104D37DDE4FF69881F9B97",
-  "size": 1211992,
-  "notes": "撤回网页阅读模式，我的页回到纯原生方案；已装 2.2.5 可直接覆盖升级"
+  "version": "2.2.7",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.7/app-2.2.7-vc42.apk",
+  "sha256": "EE9F49C446C38767DE4A05D4D44603DF8E602C37D8A3090B5FAC795EBAE11394",
+  "size": 1211932,
+  "notes": "请求 UA 改为 iDOKit/1.0.0 RSSX/1.0.0，解除 210 限制"
 }
