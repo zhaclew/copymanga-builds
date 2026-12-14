@@ -1,8 +1,8 @@
 {
-  "version": "2.2.0",
-  "versionCode": 35,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.0/CopyMangaX-2.2.0-vc35.apk",
-  "sha256": "78DED72DCD0215CB03721FB43F2138D97A97975B278B907CE3456676EDC2FC61",
-  "size": 1209205,
-  "notes": "首页新增漫画推荐，取 homeIndex 的 recComics，排在最近更新之前"
+  "version": "2.2.1",
+  "versionCode": 36,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.1/CopyMangaX-2.2.1-vc36.apk",
+  "sha256": "8A589D3E1A58339C2FBD1929240C604FEC9C432936D9C85F94EA882411D05855",
+  "size": 1209064,
+  "notes": "首页去掉热门更新板块，最近更新之后直接接新作上架"
 }
