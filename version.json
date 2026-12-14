@@ -1,7 +1,7 @@
 {
   "version": "2.2.2",
   "versionCode": 37,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.2/CopyMangaX-2.2.2-vc37.apk",
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.2.2/app-2.2.2-vc37.apk",
   "sha256": "54105F7047B51A7BC5987CB576C5A0D352B1D4EB24A8D2D7199CBE8F24B2C52F",
   "size": 1209265,
   "notes": "漫画推荐改为 recs 接口取 12 本支持横向滑动，加展开更多进推荐列表；不足 3 本隐藏展开按钮"
