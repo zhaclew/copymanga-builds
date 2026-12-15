@@ -1,8 +1,8 @@
 {
-  "version": "2.3.4",
-  "versionCode": 47,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.3.4/app-2.3.4-vc47.apk",
-  "sha256": "2DE81A7799DA389A33EFA9EA4C25F47F9E30947253AF0BC5F2BDF8247884F527",
-  "size": 1215159,
-  "notes": "修复挖孔屏看漫画全屏：状态栏位置不再留白条"
+  "version": "2.3.5",
+  "versionCode": 48,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.3.5/app-2.3.5-vc48.apk",
+  "sha256": "0AB00DD12D569F2C8C2FB5342DBF375FA7EEB70267F4E34FAC8EC5DE3D2A7AA8",
+  "size": 1215171,
+  "notes": "修复退出阅读器后首页顶部多出一段空白"
 }
