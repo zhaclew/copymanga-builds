@@ -1,8 +1,8 @@
 {
-  "version": "2.4",
-  "versionCode": 50,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.4/app-2.4-vc50.apk",
-  "sha256": "2B3EE78647D0193F2C07B79543715046533DF25E48BE4C5DDFB0E554188E2929",
-  "size": 1215160,
-  "notes": "回退到 2.3.5 布局，版本号改为 2.4"
+  "version": "2.5",
+  "versionCode": 51,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.5/app-2.5-vc51.apk",
+  "sha256": "91935D1F10B31C47B2742BDEAFCBEDD99425A6CE9126D1146E2CDDF9E31CD6CD",
+  "size": 1216882,
+  "notes": "发现页筛选、排行榜榜单/榜期切换加整屏平移动画；快速连续切换筛选只保留最后一次结果"
 }
