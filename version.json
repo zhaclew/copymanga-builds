@@ -1,8 +1,8 @@
 {
-  "version": "2.6",
-  "versionCode": 52,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.6/app-2.6-vc52.apk",
-  "sha256": "8570ED84128F08513B9F5F1A0A216D83D9308245F7EEC53D5BAA346AA3C2FDB3",
-  "size": 1217635,
-  "notes": "发现页筛选结果缓存并预取排序，更新/热门来回切换不再转圈；排行榜按钮固定位置"
+  "version": "2.7",
+  "versionCode": 53,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.7/app-2.7-vc53.apk",
+  "sha256": "1FBEA98395A6BF0DEF34961A0B2ECCF0040076F25185F0BE47FC9A0AAFBF425C",
+  "size": 1218122,
+  "notes": "返回键防抖；非首页返回首页；首页双击退出确认；丢弃过期详情回包"
 }
