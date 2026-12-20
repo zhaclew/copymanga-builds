@@ -1,8 +1,8 @@
 {
-  "version": "2.7",
-  "versionCode": 53,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.7/app-2.7-vc53.apk",
-  "sha256": "1FBEA98395A6BF0DEF34961A0B2ECCF0040076F25185F0BE47FC9A0AAFBF425C",
-  "size": 1218122,
-  "notes": "返回键防抖；非首页返回首页；首页双击退出确认；丢弃过期详情回包"
+  "version": "2.8",
+  "versionCode": 54,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.8/app-2.8-vc54.apk",
+  "sha256": "21735C00D487866F9F7226D741B314D6F1C2511A6081A2872A8E5D80107C1CB9",
+  "size": 1218693,
+  "notes": "封面缓存与漫画页缓存分离，看漫画不再挤掉封面；后台预取与当前页面图片加载隔离，返回首页/发现页不再黑屏占位。"
 }
