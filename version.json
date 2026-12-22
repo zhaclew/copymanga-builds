@@ -1,8 +1,8 @@
 {
-  "version": "2.8",
-  "versionCode": 54,
-  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.8/app-2.8-vc54.apk",
-  "sha256": "21735C00D487866F9F7226D741B314D6F1C2511A6081A2872A8E5D80107C1CB9",
-  "size": 1218693,
-  "notes": "封面缓存与漫画页缓存分离，看漫画不再挤掉封面；后台预取与当前页面图片加载隔离，返回首页/发现页不再黑屏占位。"
+  "version": "2.9",
+  "versionCode": 55,
+  "apkUrl": "https://github.com/zhaclew/copymanga-builds/releases/download/v2.9/app-2.9-vc55.apk",
+  "sha256": "A425B1ABE42AF4BCFA7ECB44B9748872BC0E7AE5990DF5395CBD149E501FE5D2",
+  "size": 1219186,
+  "notes": "修复接口与榜单站点域名被阻断：API 切换至 api.copy202601.com（备线 api.copy202602.com，失败自动切换），男頻榜站点切换至 www.copy5000.com"
 }
